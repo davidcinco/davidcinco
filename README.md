@@ -6,7 +6,7 @@ I build software applications, databases and RESTful APIs.
 
 I've been working with Python, SQL and relational databases building Cross-Platform Applications for Desktop and Mobile devices for the past 4 years.
 
-My main language is Python but I like using other languages; TypeScript, Ruby, Golang. I'm also curious and learning about Network Engineering.
+My main language is Python but I like using other languages; TypeScript, Ruby, Golang. I'm also learning more about Networking and Infrastructure.
 
 ---------------------------------------------------
 Some of the things that I like to do in my free time:
